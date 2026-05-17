@@ -1,0 +1,10 @@
+build*/
+*.o
+*.a
+*.so
+*.gcno
+*.gcda
+coverage.info
+coverage_html/
+compile_commands.json
+.cache/

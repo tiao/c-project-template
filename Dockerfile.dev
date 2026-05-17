@@ -1,0 +1,19 @@
+FROM ubuntu:24.04
+
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    sudo \
+    cmake \
+    gcc \
+    make \
+    lcov \
+    valgrind \
+    clang \
+    clang-tidy \
+    clang-format \
+    cppcheck \
+    libcmocka-dev \
+    libc6-dbg \
+    nodejs \
+    && rm -rf /var/lib/apt/lists/*
+
+WORKDIR /workspace
